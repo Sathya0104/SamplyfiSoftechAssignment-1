@@ -1,0 +1,12 @@
+.card{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: white;
+    border:'none';
+    border-radius: 0px;
+    box-shadow: 5px;
+    flex-wrap: wrap;
+    
+}
